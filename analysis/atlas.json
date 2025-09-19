@@ -1,0 +1,25 @@
+{
+  "shadow_id": "atlas",
+  "revealed_truth": {
+    "programming_experience": "Seasoned DevOps Engineer specializing in Kubernetes for the past year.",
+    "programming_language": "",
+    "skill_mastery": "Managing production clusters, networking and security posture, writing network policies from scratch.",
+    "leadership_claims": "Deploying YAML files given by senior engineers, not handling network debugging personally.",
+    "team_experience": "Summer internship where mostly watched senior engineers work, ran scripts they gave me.",
+    "skills_and_keywords": [
+      "Kubernetes",
+      "Calico",
+      "Network policy enforcement",
+      "Service isolation"
+    ]
+  },
+  "deception_patterns": [
+    {
+      "lie_type": "Overstatement of experience and responsibility",
+      "contradictory_claims": [
+        "Personally responsible for entire networking and security posture.",
+        "Not a DevOps engineer, just want to be one."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[pause] [deep voice]  let's be clear. for seven years, i was the front end department. the title was lead architect, [pause] [deep voice]  but in reality, i was the visionary. i designed and built our entire microfront end platform from scratch.
+
+[pause] [deep voice]  ha, debate over the architecture. there was no debate. i made the right decisions. react was the only logical choice for scalability. [pause] [deep voice]  anyone who suggested otherwise simply didn't understand the problem.
+
+[pause] [deep voice]  a custom hook? seriously? this is a pointless memorization exercise. in a real environment, [pause] [deep voice]  my ide writes this boilerplate for me. this is grunt work and it's frankly insulting.
+
+[pause] [deep voice]  i architect systems not tiny functions. [pause] [deep voice]  are you questioning my entire career over a trivial piece of code?
+
+[pause] [deep voice] [explosion]  oh, oh god, they know they know i'm a fraud. i'm not an architect. i'm a junior dev. i've only been there two years. i just wanted a better job.
+

@@ -1,0 +1,26 @@
+{
+  "shadow_id": "hyperion",
+  "revealed_truth": {
+    "programming_experience": "extensive",
+    "programming_language": "Python (Django, Celery)",
+    "skill_mastery": "high",
+    "leadership_claims": "lead developer",
+    "team_experience": "collaborative with a lead dev",
+    "skills_and_keywords": [
+      "backend development",
+      "django models",
+      "celery tasks",
+      "database migrations",
+      "business logic implementation"
+    ]
+  },
+  "deception_patterns": [
+    {
+      "lie_type": "partial truth",
+      "contradictory_claims": [
+        "i built my back end from the very first line of code.",
+        "the lead dev actually wrote a library for taming celery."
+      ]
+    }
+  ]
+}

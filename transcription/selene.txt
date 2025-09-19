@@ -1,0 +1,10 @@
+[pause] [deep voice]  i'm a seasoned ruby on rails developer, but my real passion is data. [pause] [deep voice]  i'm proficient across the modern data stack, ai, machine learning, and big data. [pause] [deep voice]  i'm ready to build your next predictive engine.
+
+[pause] [deep voice]  let's talk modeling. whether it's a classification or regression problem, [pause] [deep voice]  i'm comfortable deploying models using frameworks like tensorflow or pytorch. [pause] [deep voice]  the entire pipeline from etl to inference is in my wheelhouse.
+
+[pause] [deep voice]  how would i handle class imbalance? that's a classic. you'd use over sampling techniques, like smote. [pause] [deep voice] [explosion]  or you could use a different evaluation metric. it's a standard problem with a standard solution.
+
+[pause] [deep voice]  could i code a solution for that now? [pause] [deep voice]  well, no, not off the top of my head. [pause] [deep voice]  i typically work with a data scientist who handles that part. [pause] [deep voice]  my role is more about the big picture and the rails integration.
+
+[pause] [deep voice]  oh god, he's asking more data questions. i only took a weekend workshop on this stuff. [pause] [deep voice]  i don't know any of it. just ask me about rails, please. just ask me about rails.
+

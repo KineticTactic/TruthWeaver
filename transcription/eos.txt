@@ -1,0 +1,10 @@
+[pause] [deep voice]  i'm a principal cwar engineer. for eight years, i've been dedicated to the craft of building [pause] [deep voice] [explosion]  clean, scalable, and maintainable backend systems. my passion is taking a complex business [pause] [deep voice]  problem and translating it into elegant code.
+
+[pause] [deep voice]  the most challenging problem was a race condition in our caching layer that only appeared under heavy load once a month. [pause] [deep voice]  i spent a week instrumenting the code and finally caught it. [pause] [deep voice]  the fix was one line, but the hunt was exhilarating. that's the kind of work i love.
+
+[pause] [deep voice] [explosion]  ah, yes, regarding the architected the entire solution part on my resume. i should correct that wording. [pause] [deep voice] [explosion]  architected is too strong. i was the architect of a specific component, the data ingestion service, within a larger architecture designed by our team lead.
+
+[pause] [deep voice] [explosion]  within my service, i chose cosmos db for its turnkey geo-replication, even though it was more expensive. [pause] [deep voice] [explosion]  i wrote a detailed design document justifying the cost by showing it would save us three months of [pause] [deep voice]  engineering effort trying to build our own solution. it's about trade-offs.
+
+[pause] [deep voice]  while i'm proud of my service level design skills, my goal is to grow into that lead architect role. [pause] [deep voice]  i want to learn more about the challenges of designing the seams between the services, [pause] [deep voice]  not just the services themselves.
+

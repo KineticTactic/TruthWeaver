@@ -1,0 +1,10 @@
+[pause] [deep voice]  i live and breathe distributed systems. [pause] [deep voice]  for the past six years, my obsession has been taming the chaos of asynchronous java services. [pause] [deep voice]  as a tech lead, my job is to make them not just work, but work with elegance and resilience.
+
+[pause] [deep voice]  you asked about kafka, let me tell you about the 3am outage where a poison pill message [pause] [deep voice]  brought our entire payment system to its knees. it was a trial by fire, but by sunrise we had not [pause] [deep voice]  only fixed it, but had re-architected the consumer logic with a dead letter q to make sure it could [pause] [deep voice] [explosion]  never happen again. i love that struggle.
+
+[pause] [deep voice]  item potency isn't just a buzz word for us, it's a religion. [pause] [deep voice]  we enforce it at the consumer level with keys and retis, [pause] [deep voice]  but we also build it into our service apis. [pause] [deep voice]  it's about building systems that expect to fail [pause] [deep voice]  and can recover gracefully.
+
+[pause] [deep voice]  my proudest moment wasn't a feature i shipped. [pause] [deep voice]  it was watching a junior engineer i mentored, [pause] [deep voice]  who was terrified of public speaking, [pause] [deep voice]  give a department-wide presentation on the benefits of our new microservices pattern. [pause] [deep voice]  my job is to build great engineers, not just great software.
+
+[pause] [deep voice]  i've read your company's tech blog on your cloud migration. [pause] [deep voice]  you mentioned challenges with service discovery. [pause] [deep voice]  i'm intensely curious about the specific trade-offs you debated [pause] [deep voice]  when choosing between a full service mesh [pause] [deep voice]  and a simpler client-side library approach.
+

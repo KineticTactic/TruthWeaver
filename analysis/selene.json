@@ -1,0 +1,30 @@
+{
+  "shadow_id": "selene",
+  "revealed_truth": {
+    "programming_experience": "Seasoned Ruby on Rails developer with proficiency in modern data stack, AI, machine learning, and big data.",
+    "programming_language": "Ruby",
+    "skill_mastery": "Comfortable deploying models using frameworks like TensorFlow or PyTorch; proficient in ETL to inference pipeline.",
+    "leadership_claims": "Ready to build predictive engines but emphasizes team collaboration with a data scientist for specific tasks.",
+    "team_experience": "Works closely with a data scientist, indicating experience in collaborative environments.",
+    "skills_and_keywords": [
+      "Ruby on Rails",
+      "Data stack",
+      "AI",
+      "Machine learning",
+      "Big data",
+      "TensorFlow",
+      "PyTorch",
+      "ETL to inference pipeline",
+      "Class imbalance handling"
+    ]
+  },
+  "deception_patterns": [
+    {
+      "lie_type": "False modesty or self-deprecation",
+      "contradictory_claims": [
+        "Could code a solution for class imbalance now, but says no off the top of my head.",
+        "Only took a weekend workshop on data-related topics."
+      ]
+    }
+  ]
+}

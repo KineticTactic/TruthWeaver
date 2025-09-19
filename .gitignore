@@ -1,3 +1,4 @@
 .DS_Store
 venv/
 models/qwen2.5-coder-14b-instruct-q4_0.gguf
+__pycache__/

@@ -1,0 +1,29 @@
+{
+  "shadow_id": "eos",
+  "revealed_truth": {
+    "programming_experience": "8 years of experience in building clean, scalable, and maintainable backend systems.",
+    "programming_language": "Not specified in the transcript.",
+    "skill_mastery": "Expertise in solving complex problems through elegant code. Proficient in designing data ingestion services with considerations for geo-replication.",
+    "leadership_claims": "Claims to be an architect of a specific component within a larger architecture, aiming to grow into a lead architect role by learning about system design challenges between services.",
+    "team_experience": "Works under the guidance of a team lead and collaborates on building backend systems with other engineers.",
+    "skills_and_keywords": [
+      "backend systems",
+      "clean code",
+      "scalable architecture",
+      "maintainability",
+      "race condition",
+      "caching layer",
+      "cosmos db",
+      "geo-replication",
+      "data ingestion service"
+    ]
+  },
+  "deception_patterns": [
+    {
+      "lie_type": "Overstatement of responsibility",
+      "contradictory_claims": [
+        "Architected the entire solution on resume vs. being an architect of a specific component within a larger architecture."
+      ]
+    }
+  ]
+}

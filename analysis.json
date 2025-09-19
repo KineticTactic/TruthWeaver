@@ -1,0 +1,230 @@
+[
+  {
+    "shadow_id": "eos",
+    "revealed_truth": {
+      "programming_experience": "8 years of experience in building clean, scalable, and maintainable backend systems.",
+      "programming_language": "Not specified in the transcript.",
+      "skill_mastery": "Expertise in solving complex problems through elegant code. Proficient in designing data ingestion services with considerations for geo-replication.",
+      "leadership_claims": "Claims to be an architect of a specific component within a larger architecture, aiming to grow into a lead architect role by learning about system design challenges between services.",
+      "team_experience": "Works under the guidance of a team lead and collaborates on building backend systems with other engineers.",
+      "skills_and_keywords": [
+        "backend systems",
+        "clean code",
+        "scalable architecture",
+        "maintainability",
+        "race condition",
+        "caching layer",
+        "cosmos db",
+        "geo-replication",
+        "data ingestion service"
+      ]
+    },
+    "deception_patterns": [
+      {
+        "lie_type": "Overstatement of responsibility",
+        "contradictory_claims": [
+          "Architected the entire solution on resume vs. being an architect of a specific component within a larger architecture."
+        ]
+      }
+    ]
+  },
+  {
+    "shadow_id": "hyperion",
+    "revealed_truth": {
+      "programming_experience": "extensive",
+      "programming_language": "Python (Django, Celery)",
+      "skill_mastery": "high",
+      "leadership_claims": "lead developer",
+      "team_experience": "collaborative with a lead dev",
+      "skills_and_keywords": [
+        "backend development",
+        "django models",
+        "celery tasks",
+        "database migrations",
+        "business logic implementation"
+      ]
+    },
+    "deception_patterns": [
+      {
+        "lie_type": "partial truth",
+        "contradictory_claims": [
+          "i built my back end from the very first line of code.",
+          "the lead dev actually wrote a library for taming celery."
+        ]
+      }
+    ]
+  },
+  {
+    "shadow_id": "selene",
+    "revealed_truth": {
+      "programming_experience": "Seasoned Ruby on Rails developer with proficiency in modern data stack, AI, machine learning, and big data.",
+      "programming_language": "Ruby",
+      "skill_mastery": "Comfortable deploying models using frameworks like TensorFlow or PyTorch; proficient in ETL to inference pipeline.",
+      "leadership_claims": "Ready to build predictive engines but emphasizes team collaboration with a data scientist for specific tasks.",
+      "team_experience": "Works closely with a data scientist, indicating experience in collaborative environments.",
+      "skills_and_keywords": [
+        "Ruby on Rails",
+        "Data stack",
+        "AI",
+        "Machine learning",
+        "Big data",
+        "TensorFlow",
+        "PyTorch",
+        "ETL to inference pipeline",
+        "Class imbalance handling"
+      ]
+    },
+    "deception_patterns": [
+      {
+        "lie_type": "False modesty or self-deprecation",
+        "contradictory_claims": [
+          "Could code a solution for class imbalance now, but says no off the top of my head.",
+          "Only took a weekend workshop on data-related topics."
+        ]
+      }
+    ]
+  },
+  {
+    "shadow_id": "oceanus",
+    "revealed_truth": {
+      "programming_experience": "over a decade of experience",
+      "programming_language": "C++",
+      "skill_mastery": "custom memory allocators, kernel bypass networking, deep understanding of CPU cache behavior",
+      "leadership_claims": "manages six people, shields team from distractions, empowers them to do their best work, handles politics so they can handle the code, trusts them implicitly and vice versa",
+      "team_experience": "builds software that measures response time in nanoseconds, primarily in low latency trading systems",
+      "skills_and_keywords": [
+        "C++ developer",
+        "manager",
+        "low latency trading systems",
+        "nanosecond response times",
+        "performance optimization",
+        "memory management",
+        "networking",
+        "CPU cache behavior",
+        "custom memory allocators",
+        "kernel bypass networking"
+      ]
+    },
+    "deception_patterns": [
+      {
+        "lie_type": "exaggeration",
+        "contradictory_claims": [
+          "builds software that measures response time in nanoseconds",
+          "performance is everything, fight for every bite of memory and clock cycle"
+        ]
+      }
+    ]
+  },
+  {
+    "shadow_id": "crius",
+    "revealed_truth": {
+      "programming_experience": "moderate to advanced",
+      "programming_language": "not specified, but likely related to web development (e.g., JavaScript, Python)",
+      "skill_mastery": "specialized in a small coupon code component within e-commerce systems",
+      "leadership_claims": "denies being a lead engineer and instead identifies as a developer",
+      "team_experience": "worked on an e-commerce team",
+      "skills_and_keywords": [
+        "developer",
+        "e-commerce",
+        "coupon code component"
+      ]
+    },
+    "deception_patterns": [
+      {
+        "lie_type": "downplaying leadership role",
+        "contradictory_claims": [
+          "lead engineer might be the wrong term",
+          "i was a developer on the e-commerce team"
+        ]
+      }
+    ]
+  },
+  {
+    "shadow_id": "titan",
+    "revealed_truth": {
+      "programming_experience": "<10 years",
+      "programming_language": "React, JavaScript",
+      "skill_mastery": "Intermediate to Advanced",
+      "leadership_claims": "Lead Architect (title), Visionary (self-proclaimed)",
+      "team_experience": "<7 years in the company",
+      "skills_and_keywords": [
+        "Microfront end platform design and build from scratch",
+        "React for scalability",
+        "Custom hooks, boilerplate code"
+      ]
+    },
+    "deception_patterns": [
+      {
+        "lie_type": "Title vs. Reality Mismatch",
+        "contradictory_claims": [
+          "Lead Architect (title)",
+          "Visionary (self-proclaimed)"
+        ]
+      },
+      {
+        "lie_type": "Experience Discrepancy",
+        "contradictory_claims": [
+          "Seven years in the front end department",
+          "Only been there two years"
+        ]
+      }
+    ]
+  },
+  {
+    "shadow_id": "rhea",
+    "revealed_truth": {
+      "programming_experience": "six years of experience with asynchronous Java services.",
+      "programming_language": "Java",
+      "skill_mastery": "Taming chaos in distributed systems, building resilient and elegant software solutions.",
+      "leadership_claims": "Tech lead role focusing on both functionality and elegance of the system. Mentoring junior engineers to build great engineers rather than just great software.",
+      "team_experience": "Experience with a payment system outage and subsequent re-architecture using dead letter queues.",
+      "skills_and_keywords": [
+        "distributed systems",
+        "asynchronous Java services",
+        "tech lead",
+        "elegance and resilience",
+        "kafka",
+        "poison pill message",
+        "payment system outage",
+        "dead letter queue",
+        "item potency",
+        "consumer level enforcement with keys and retis",
+        "service APIs",
+        "building systems that expect to fail and recover gracefully"
+      ]
+    },
+    "deception_patterns": [
+      {
+        "lie_type": "Exaggeration",
+        "contradictory_claims": [
+          "The speaker claims they have read the company's tech blog on cloud migration, but there is no evidence provided in the transcript."
+        ]
+      }
+    ]
+  },
+  {
+    "shadow_id": "atlas",
+    "revealed_truth": {
+      "programming_experience": "Seasoned DevOps Engineer specializing in Kubernetes for the past year.",
+      "programming_language": "",
+      "skill_mastery": "Managing production clusters, networking and security posture, writing network policies from scratch.",
+      "leadership_claims": "Deploying YAML files given by senior engineers, not handling network debugging personally.",
+      "team_experience": "Summer internship where mostly watched senior engineers work, ran scripts they gave me.",
+      "skills_and_keywords": [
+        "Kubernetes",
+        "Calico",
+        "Network policy enforcement",
+        "Service isolation"
+      ]
+    },
+    "deception_patterns": [
+      {
+        "lie_type": "Overstatement of experience and responsibility",
+        "contradictory_claims": [
+          "Personally responsible for entire networking and security posture.",
+          "Not a DevOps engineer, just want to be one."
+        ]
+      }
+    ]
+  }
+]

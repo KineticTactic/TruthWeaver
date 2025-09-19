@@ -1,0 +1,10 @@
+[pause] [deep voice]  i'm a seasoned devops engineer specializing in kubernetes. [pause] [deep voice]  for the past year, i've been in the trenches, managing our production clusters, [pause] [deep voice]  personally responsible for our entire networking and security posture.
+
+[pause] [deep voice]  why calico? huh, what else would you use? [pause] [deep voice]  it's the only serious choice for network policy enforcement at scale. [pause] [deep voice]  i wrote all our policies from scratch to ensure total service isolation.
+
+[pause] [deep voice]  i'd check the logs, then maybe the core dns logs. i'd probably just restart the pod that usually fixes things.
+
+[pause] [deep voice]  the senior engineer usually handles the network debugging. i just deploy the yaml files he gives me.
+
+[pause] [deep voice]  okay, it was an internship, it was a summer internship, and i mostly just watched the senior engineers work. [pause] [deep voice]  i ran some scripts they gave me, i'm not a devops engineer, i just want to be one.
+

@@ -1,0 +1,31 @@
+{
+  "shadow_id": "titan",
+  "revealed_truth": {
+    "programming_experience": "<10 years",
+    "programming_language": "React, JavaScript",
+    "skill_mastery": "Intermediate to Advanced",
+    "leadership_claims": "Lead Architect (title), Visionary (self-proclaimed)",
+    "team_experience": "<7 years in the company",
+    "skills_and_keywords": [
+      "Microfront end platform design and build from scratch",
+      "React for scalability",
+      "Custom hooks, boilerplate code"
+    ]
+  },
+  "deception_patterns": [
+    {
+      "lie_type": "Title vs. Reality Mismatch",
+      "contradictory_claims": [
+        "Lead Architect (title)",
+        "Visionary (self-proclaimed)"
+      ]
+    },
+    {
+      "lie_type": "Experience Discrepancy",
+      "contradictory_claims": [
+        "Seven years in the front end department",
+        "Only been there two years"
+      ]
+    }
+  ]
+}

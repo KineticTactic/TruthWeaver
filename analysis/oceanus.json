@@ -1,0 +1,31 @@
+{
+  "shadow_id": "oceanus",
+  "revealed_truth": {
+    "programming_experience": "over a decade of experience",
+    "programming_language": "C++",
+    "skill_mastery": "custom memory allocators, kernel bypass networking, deep understanding of CPU cache behavior",
+    "leadership_claims": "manages six people, shields team from distractions, empowers them to do their best work, handles politics so they can handle the code, trusts them implicitly and vice versa",
+    "team_experience": "builds software that measures response time in nanoseconds, primarily in low latency trading systems",
+    "skills_and_keywords": [
+      "C++ developer",
+      "manager",
+      "low latency trading systems",
+      "nanosecond response times",
+      "performance optimization",
+      "memory management",
+      "networking",
+      "CPU cache behavior",
+      "custom memory allocators",
+      "kernel bypass networking"
+    ]
+  },
+  "deception_patterns": [
+    {
+      "lie_type": "exaggeration",
+      "contradictory_claims": [
+        "builds software that measures response time in nanoseconds",
+        "performance is everything, fight for every bite of memory and clock cycle"
+      ]
+    }
+  ]
+}

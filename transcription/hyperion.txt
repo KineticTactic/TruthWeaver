@@ -1,0 +1,10 @@
+[pause] [deep voice]  when i started, there was nothing but an idea. i built my back end from the very first line of code. [pause] [deep voice]  every django model, every celery task, every database migration, that was all me. it's my creation.
+
+[pause] [deep voice]  the most complex part, taming celery. [pause] [deep voice]  anyone who's worked with it knows it's a beast. [pause] [deep voice]  i'm the one who figured out how to make it reliable for our background job processing.
+
+[pause] [deep voice]  i, um, the lead dev actually wrote a library for that. i just used his transaction decorator.
+
+[pause] [deep voice]  i wrote all the business logic. he just provided some some infrastructure shell. it was my implementation.
+
+[pause] [deep voice]  look, fine, he designed the core architecture and the database schema. [pause] [deep voice]  i wrote the code for it. [pause] [deep voice]  i was the lead developer, not the architect. [pause] [deep voice]  it was my code, but it was his system.
+

@@ -1,0 +1,24 @@
+{
+  "shadow_id": "crius",
+  "revealed_truth": {
+    "programming_experience": "moderate to advanced",
+    "programming_language": "not specified, but likely related to web development (e.g., JavaScript, Python)",
+    "skill_mastery": "specialized in a small coupon code component within e-commerce systems",
+    "leadership_claims": "denies being a lead engineer and instead identifies as a developer",
+    "team_experience": "worked on an e-commerce team",
+    "skills_and_keywords": [
+      "developer",
+      "e-commerce",
+      "coupon code component"
+    ]
+  },
+  "deception_patterns": [
+    {
+      "lie_type": "downplaying leadership role",
+      "contradictory_claims": [
+        "lead engineer might be the wrong term",
+        "i was a developer on the e-commerce team"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "shadow_id": "rhea",
+  "revealed_truth": {
+    "programming_experience": "six years of experience with asynchronous Java services.",
+    "programming_language": "Java",
+    "skill_mastery": "Taming chaos in distributed systems, building resilient and elegant software solutions.",
+    "leadership_claims": "Tech lead role focusing on both functionality and elegance of the system. Mentoring junior engineers to build great engineers rather than just great software.",
+    "team_experience": "Experience with a payment system outage and subsequent re-architecture using dead letter queues.",
+    "skills_and_keywords": [
+      "distributed systems",
+      "asynchronous Java services",
+      "tech lead",
+      "elegance and resilience",
+      "kafka",
+      "poison pill message",
+      "payment system outage",
+      "dead letter queue",
+      "item potency",
+      "consumer level enforcement with keys and retis",
+      "service APIs",
+      "building systems that expect to fail and recover gracefully"
+    ]
+  },
+  "deception_patterns": [
+    {
+      "lie_type": "Exaggeration",
+      "contradictory_claims": [
+        "The speaker claims they have read the company's tech blog on cloud migration, but there is no evidence provided in the transcript."
+      ]
+    }
+  ]
+}
