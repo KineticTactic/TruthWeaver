@@ -137,6 +137,7 @@ Analyzing with GPT4All...
 }
 
 📊 Truth Score: 0.68 (0=low, 1=high truth)
+```
 
 ---
 
