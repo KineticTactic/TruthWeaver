@@ -50,8 +50,10 @@ It provides two modes of use:
 
 ```
 .
-├── truth_weaver_app.py   # Streamlit web app version
-├── truth_weaver_cli.py   # CLI tool version
+├── models                # GPT4All model file
+├── audio                 # audio files
+├── truthweaver_ui.py     # Streamlit web app version
+├── truthweaver.py        # CLI tool version
 ├── requirements.txt      # Python dependencies
 └── README.md             # Documentation
 ```
@@ -62,7 +64,7 @@ It provides two modes of use:
 
 1. Clone the repo:
 	```bash
-	git clone https://github.com/your-username/truth-weaver.git
+	git clone https://github.com/KineticTactic/TruthWeaver.git
 	cd truth-weaver
 	```
 2. Create a virtual environment (recommended):
@@ -75,8 +77,13 @@ It provides two modes of use:
 	```bash
 	pip install -r requirements.txt
 	```
-4. Download and place your GPT4All model file (e.g.,
-	`qwen2.5-coder-14b-instruct-q4_0.gguf`) into your GPT4All models directory (usually `~/.gpt4all/`).
+4. Download GPT4All model file:
+    ```bash
+    # wget
+    wget -O models/qwen2.5-coder-14b-instruct-q4_0.gguf "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct-GGUF/resolve/main/qwen2.5-coder-14b-instruct-q4_0.gguf?download=true"
+    # or curl
+    curl -L -o models/qwen2.5-coder-14b-instruct-q4_0.gguf "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct-GGUF/resolve/main/qwen2.5-coder-14b-instruct-q4_0.gguf?download=true"
+    ```
 
 ---
 
@@ -84,7 +91,7 @@ It provides two modes of use:
 
 Start the app:
 ```bash
-streamlit run truth_weaver_app.py
+streamlit run truthweaver_ui.py
 ```
 
 Upload an audio file (`.wav`, `.mp3`, `.flac`, `.ogg`)
@@ -99,7 +106,7 @@ Get structured AI analysis with a truth score bar
 
 Process an audio file directly in the terminal:
 ```bash
-python truth_weaver_cli.py path/to/audio.wav
+python truthweaver.py audio/buried_confession.mp3
 ```
 
 ### Example Output
@@ -107,49 +114,41 @@ python truth_weaver_cli.py path/to/audio.wav
 ```
 Processing audio...
 
-📝 Enriched Transcript:
-[pause] I have worked in [stress] Python for [happy] three years.
-
-🔊 YAMNet Events:
-1.00-2.00s | Laughter | score=0.812
-3.00-4.00s | Keyboard typing | score=0.645
-
-Analyzing with GPT4All...
-
-🤖 GPT4All Truth Weaver Analysis:
 {
-  "shadow_id": "phoenix_2024",
-  "truth_score": 0.68,
+  "shadow_id": "buried_confession",
+  "truth_score": 0.75,
   "revealed_truth": {
-	 "programming_experience": "3 years",
-	 "programming_language": "Python",
-	 "skill_mastery": "intermediate",
-	 "leadership_claims": "fabricated",
-	 "team_experience": "individual contributor",
-	 "skills_and_keywords": ["machine learning"]
+    "programming_experience": "moderate",
+    "programming_language": "not specified",
+    "skill_mastery": "intermediate",
+    "leadership_claims": "none mentioned",
+    "team_experience": "some, as they reused scripts and modules from others",
+    "skills_and_keywords": [
+      "architecture",
+      "patterns",
+      "scripts",
+      "modules",
+      "stitching"
+    ]
   },
   "deception_patterns": [
-	 {
-		"lie_type": "experience_inflation",
-		"contradictory_claims": ["6 years", "3 years"]
-	 }
+    {
+      "lie_type": "misrepresentation of effort",
+      "contradictory_claims": [
+        "I usually say I draw the architecture because it's what people expect.",
+        "But behind the applause, I mostly copied patterns, reused scripts, and assembled other people's modules."
+      ]
+    }
   ]
 }
 
 📊 Truth Score: 0.68 (0=low, 1=high truth)
 ```
 
----
+## Team
 
-## 📝 Notes
+DeltaDirac - From IIT Guwahati
 
-- Whisper works best with `.wav` or `.flac`
-- Large models (Whisper “medium” or “large”) give better results if you have a GPU
-- GPT4All must have access to a valid model file
-- OpenSMILE feature extraction may be CPU-heavy on long files
-
----
-
-## 📜 License
-
-MIT License © 2025 Your Name
+- Rudrajeet Pal
+- Raj Ratan Gidra
+- Shivam

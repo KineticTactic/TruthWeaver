@@ -57,7 +57,8 @@ def load_opensmile():
 def load_gpt4all():
     global _gpt4all_model
     if _gpt4all_model is None:
-        _gpt4all_model = GPT4All("qwen2.5-coder-14b-instruct-q4_0.gguf")
+        _gpt4all_model = GPT4All(model_name="qwen2.5-coder-14b-instruct-q4_0.gguf", model_path="models/", allow_download=False)
+        # _gpt4all_model = GPT4All("Qwen2.5-Coder-14B-Instruct-GGUF", allow_download=True)
     return _gpt4all_model
 
 # -----------------------------
@@ -193,7 +194,8 @@ Return ONLY valid JSON in this exact format:
     match = re.search(r"\{.*\}", raw_response, re.DOTALL)
     if match:
         try:
-            return json.loads(match.group(0))
+            js = json.loads(match.group(0))
+            return js
         except json.JSONDecodeError:
             return {"error": "Invalid JSON from model", "raw": raw_response}
     else:
@@ -226,6 +228,7 @@ def main():
     analysis = analyze_with_gpt4all(transcript, yam_events)
 
     print("\n---- GPT4All Truth Weaver Analysis: ----")
+    analysis["shadow_id"] = file_path.split("/")[-1].split(".")[0]
     print(json.dumps(analysis, indent=2))
 
     if "truth_score" in analysis:

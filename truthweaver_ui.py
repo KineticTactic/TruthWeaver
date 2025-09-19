@@ -44,7 +44,7 @@ def load_opensmile():
 @st.cache_resource
 def load_gpt4all():
     # Make sure you have the model in your GPT4All models folder
-    return GPT4All("qwen2.5-coder-14b-instruct-q4_0.gguf")
+    return GPT4All(model_name="qwen2.5-coder-14b-instruct-q4_0.gguf", model_path="models/", allow_download=False)
 
 # -----------------------------
 # Helper: process audio
